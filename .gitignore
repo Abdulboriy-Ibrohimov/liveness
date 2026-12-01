@@ -1,0 +1,10 @@
+data/
+source/
+failures/
+*.jpg
+*.jpeg
+*.png
+!confusion_matrix.png
+*.mp4
+*.mov
+__pycache__/
